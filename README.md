@@ -4,7 +4,7 @@ Unofficial Python integrations for Kolm Kontrast.
 
 ## Integrations
 
-- `kolm_kontrast_get_sauna_schedule.py` - `get_sauna_schedule` (7 live events).
+- `kolm_kontrast_get_sauna_schedule.py` - `get_sauna_schedule`.
 
 ## Usage
 
